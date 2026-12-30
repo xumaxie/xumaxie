@@ -40,8 +40,12 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=xumaxie&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7C8CFF&icon_color=7C8CFF" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xumaxie&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7C8CFF" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xumaxie&theme=tokyonight" alt="Profile details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xumaxie&theme=tokyonight" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xumaxie&theme=tokyonight" alt="Most commit language" />
 </div>
 
 <div align="center">
